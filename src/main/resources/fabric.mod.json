@@ -1,0 +1,16 @@
+{
+  "schemaVersion": 1,
+  "id": "friendfinder",
+  "version": "2.0.0",
+  "name": "Friend Finder",
+  "description": "Find friends: tracers, glow, multi-track and an everyone mode.",
+  "environment": "client",
+  "mixins": ["friendfinder.mixins.json"],
+  "entrypoints": { "client": ["com.example.friendfinder.FriendFinder"] },
+  "depends": {
+    "fabricloader": ">=0.20.1",
+    "minecraft": "~26.3",
+    "java": ">=25",
+    "fabric-api": "*"
+  }
+}

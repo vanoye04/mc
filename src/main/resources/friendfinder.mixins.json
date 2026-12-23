@@ -1,0 +1,7 @@
+{
+  "required": true,
+  "package": "com.example.friendfinder.mixin",
+  "compatibilityLevel": "JAVA_25",
+  "client": ["EntityMixin"],
+  "injectors": { "defaultRequire": 1 }
+}
